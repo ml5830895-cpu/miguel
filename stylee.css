@@ -1,0 +1,261 @@
+/* === RESET GENERAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* === ESTILOS BASE === */
+body {
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* === ENCABEZADO === */
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  background: #222;
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 0 40px;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.navbar {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fdfdfd;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* === HEADER PRINCIPAL === */
+.header {
+  padding-top: 100px; /* para que no quede debajo del menú */
+  padding-bottom: 80px;
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  border-radius: 0 0 40px 40px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.header p {
+  font-size: 18px;
+  max-width: 700px;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+/* === BOTONES === */
+.btn {
+  display: inline-block;
+  padding: 12px 35px;
+  border-radius: 30px;
+  background: #fff;
+  color: #000000;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #fff;
+}
+
+/* === SECCIÓN PRODUCTOS === */
+.sau {
+  background: #000000;
+  padding: 80px 20px;
+}
+
+.sau h2 {
+  color: #ffffff;
+  font-size: 70px;
+  margin-bottom: 15px;
+}
+
+.sau p {
+  color: #ffffff;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.box-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.box {
+  background: #f9f9f9;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  width: 260px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.box h3 {
+  color: #000000;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.box p {
+  color: #000000;
+  font-size: 15px;
+}
+
+/* === SECCIÓN NOSOTROS === */
+.about {
+  background: #fefefe;
+  padding: 80px 20px;
+  border-top: 1px solid #eee;
+}
+
+.about h2 {
+  color: #000000;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  color: #ffffff;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+/* === SECCIÓN PRECIOS === */
+.price {
+  background: linear-gradient(135deg, #000000, #000000);
+  padding: 100px 20px;
+  color: #fff;
+  border-radius: 40px 40px 0 0;
+}
+
+.price h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.price p {
+  color: #ddd;
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+/* === CONTACTO === */
+.contact {
+  background: #ddd;
+  color: #000000;
+  padding: 60px 20px;
+  border-top: 1px solid #eee;
+}
+
+.contact h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  color: #000000;
+  margin-bottom: 20px;
+  
+  text-align: center;
+  display: block;
+  width: 100%;
+  color: #000; /* Puedes cambiarlo a blanco si el fondo es oscuro */
+  font-size: 14px;
+  margin-top: 20px;
+  padding-bottom: 10px;
+
+
+}
+
+.contact small {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .head {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .title {
+    font-size: 38px;
+  }
+
+  .header p {
+    font-size: 16px;
+  }
+
+  .box {
+    width: 90%;
+  }
+
+  section p {
+    padding: 0 15px;
+  }
+  
+}
